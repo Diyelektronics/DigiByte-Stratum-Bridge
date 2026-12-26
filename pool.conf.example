@@ -1,0 +1,20 @@
+{
+  "rpc_url": "http://127.0.0.1:14022",
+  "rpc_conf": "D:/DigiByte/Data/digibyte.conf",
+  "network": "main",
+  "listen_host": "127.0.0.1",
+  "listen_port": 3338,
+  "allowed_clients": [
+    "127.0.0.1/32"
+  ],
+  "payout_address": "",
+  "difficulty": 1024,
+  "worker_difficulty": {},
+  "ip_difficulty": {},
+  "version_mask": "1f7fe000",
+  "coinbase_tag": "/DIY EleKtronics/",
+  "block_poll_seconds": 0.5,
+  "template_refresh_seconds": 10,
+  "rpc_timeout": 10,
+  "max_clients": 64
+}

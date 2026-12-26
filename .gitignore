@@ -1,0 +1,8 @@
+pool.conf
+*.log
+logs/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.zip
